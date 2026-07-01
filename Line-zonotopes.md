@@ -2,4 +2,4 @@ __Definition__: A set $Z \subset \mathbb{R}^n$ is a _line zonotope_ if there exi
 
 $Z = \\{\mathbf{M} \delta + \mathbf{G} \xi + \mathbf{c}~: \delta \in \mathbb{R}^{n_\ell}, \lVert\xi\rVert_\infty \leq 1, \mathbf{S} \delta + \mathbf{A}\xi = \mathbf{b} \\}$
 
-Line zonotopes are an extension of [[constrained zonotopes|Constrained zonotopes]] implemented in ZETA through the object `LZonotope`, located in the `objects` folder.
+Line zonotopes are an extension of [[constrained zonotopes|Constrained zonotopes]] implemented in ZETA through the `LZonotope` class located in the `objects` folder.
