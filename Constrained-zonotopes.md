@@ -2,4 +2,4 @@ __Definition__: A set $Z \subset \mathbb{R}^n$ is a _constrained zonotope_ if th
 
 $Z = \\{\mathbf{G} \xi + \mathbf{c}~: \lVert\xi\rVert_\infty \leq 1, \mathbf{A}\xi = \mathbf{b} \\}$
 
-Constrained zonotopes are an extension of [[zonotopes|Zonotopes]] implemented in ZETA through the object `CZonotope`, located in the `objects` folder.
+Constrained zonotopes are an extension of [[zonotopes|Zonotopes]] implemented in ZETA through the `CZonotope` class located in the `objects` folder.
