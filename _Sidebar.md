@@ -12,7 +12,7 @@
 * [[State estimation]]
 * [[Fault diagnosis]]
 
-### 👍 Other features
+### ⚡ Additional features
 * [[Polyhedral relaxations]]
 * [[Simulations]]
 
