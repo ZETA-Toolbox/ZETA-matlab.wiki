@@ -6,4 +6,4 @@ Meanwhile, check our [conference paper](https://ieeexplore.ieee.org/abstract/doc
 
 Most of the library documentation can be accessed using the `help` command on each function and class of the library in MATLAB.
 
-Available documentation in this wiki can be accessed from the sidebar.
+Available wiki pages can be accessed from the sidebar.
