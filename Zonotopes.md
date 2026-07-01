@@ -2,4 +2,4 @@ __Definition__: A set $Z \subset \mathbb{R}^n$ is a _zonotope_ if there exist $(
 
 $Z = \\{\mathbf{G} \xi + \mathbf{c}~: \lVert\xi\rVert_\infty \leq 1 \\} $
 
-Zonotopes are implemented in ZETA through the object `Zonotope`, located in the `objects` folder.
+Zonotopes are implemented in ZETA through the `Zonotope` class located in the `objects` folder.
